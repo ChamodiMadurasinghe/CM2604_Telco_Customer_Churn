@@ -2,19 +2,6 @@
 
 This project predicts whether a telecom customer will churn (cancel their service) using three classification models: **K-Nearest Neighbours (KNN)**, **Logistic Regression** and **Random Forest**. It covers exploratory data analysis, preprocessing, hyperparameter tuning, model comparison and a basic fairness check.
 
-## Author
-
-| Detail | Information |
-|---|---|
-| Name | M.A. Yethma Chamodi Madurasinghe |
-| RGU Student ID | 2609811 |
-| IIT Student ID | 20251116 |
-| Programme | BSc (Hons) Artificial Intelligence and Data Science |
-| Module | CM2604 Machine Learning |
-| Assessment | Coursework – Part 01 Individual Assignment |
-| Institution | Informatics Institute of Technology (IIT), in collaboration with Robert Gordon University (RGU) |
-
-
 ## Dataset
 
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM sample data, via Kaggle).
@@ -93,3 +80,15 @@ A fixed random seed (`random_state=42`) is used throughout, so the results can b
 ## Tools
 
 Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn, imbalanced-learn, Jupyter, Git
+
+## Author
+
+| Detail | Information |
+|---|---|
+| Name | M.A. Yethma Chamodi Madurasinghe |
+| RGU Student ID | 2609811 |
+| IIT Student ID | 20251116 |
+| Programme | BSc (Hons) Artificial Intelligence and Data Science |
+| Module | CM2604 Machine Learning |
+| Assessment | Coursework – Part 01 Individual Assignment |
+| Institution | Informatics Institute of Technology (IIT), in collaboration with Robert Gordon University (RGU) |
